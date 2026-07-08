@@ -1,0 +1,6 @@
+@RestfulGym_HostAddress = http://localhost:5156
+
+GET {{RestfulGym_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

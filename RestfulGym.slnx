@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Gym.FunctionApp/Gym.FunctionApp.csproj" />
+  <Project Path="RestfulGym.Tests/RestfulGym.Tests.csproj" />
+  <Project Path="RestfulGym/RestfulGym.csproj" />
+</Solution>
